@@ -165,7 +165,7 @@ a:hover { color:#fff27a; }
   </footer>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props="{&quot;contractAddress&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;CTKO000000000000000000000000000PLACEHOLDER&quot;, &quot;tsType&quot;: &quot;string&quot;}}">
+<script type="text/x-dc" data-dc-script data-props="{&quot;contractAddress&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;0x142074125b7d5a7a2659cfd4883098b921e2e46a&quot;, &quot;tsType&quot;: &quot;string&quot;}}">
 class Component extends DCLogic {
   state = { copied: false, opp: 0 };
   static OPPONENTS = [
@@ -174,7 +174,7 @@ class Component extends DCLogic {
     { name: "MEADGOD", src: "uploads/meadgod_updated.glb" },
   ];
   renderVals() {
-    const ca = this.props.contractAddress ?? "CTKO000000000000000000000000000PLACEHOLDER";
+    const ca = this.props.contractAddress ?? "0x142074125b7d5a7a2659cfd4883098b921e2e46a";
     const OPP = Component.OPPONENTS;
     const cur = OPP[this.state.opp];
     return {
